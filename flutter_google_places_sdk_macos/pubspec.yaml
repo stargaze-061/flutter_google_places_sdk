@@ -10,8 +10,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_google_places_sdk_platform_interface: ^0.3.2
-  flutter_google_places_sdk_http: ^0.2.1
+  flutter_google_places_sdk_platform_interface:
+    path: ../flutter_google_places_sdk_platform_interface
+  flutter_google_places_sdk_http:
+    path: ../flutter_google_places_sdk_http
 
 dev_dependencies:
   flutter_lints: ^5.0.0

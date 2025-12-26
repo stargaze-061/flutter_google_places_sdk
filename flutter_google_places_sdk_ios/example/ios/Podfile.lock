@@ -1,9 +1,9 @@
 PODS:
   - Flutter (1.0.0)
-  - flutter_google_places_sdk_ios (0.0.1):
+  - flutter_google_places_sdk_ios (0.0.3):
     - Flutter
-    - GooglePlaces
-  - GooglePlaces (5.0.0)
+    - GooglePlaces (~> 10.6.0)
+  - GooglePlaces (10.6.0)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
@@ -20,10 +20,10 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/flutter_google_places_sdk_ios/ios"
 
 SPEC CHECKSUMS:
-  Flutter: 50d75fe2f02b26cc09d224853bb45737f8b3214a
-  flutter_google_places_sdk_ios: 68d8df9529e979d2554bdb8076020f7515ab566d
-  GooglePlaces: 5d87ca13ed98b7a937e0d8bc7026f718c7263271
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  flutter_google_places_sdk_ios: b06fcdfa682a1f8dd39279f155b2398a6883e100
+  GooglePlaces: a7c299c7f81208ff5575a78e7e93bc654f22f4d2
 
-PODFILE CHECKSUM: 642e1262a59f7238a9b65ccfac5b00f35ff92053
+PODFILE CHECKSUM: f8b44afcf094fdea113c806614b2eadfa77f294c
 
-COCOAPODS: 1.11.2
+COCOAPODS: 1.16.2

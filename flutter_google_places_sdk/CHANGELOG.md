@@ -1,3 +1,34 @@
+## 0.5.1
+
+* **BREAKING**: Updated minimum SDK constraints
+  * Dart SDK: `>=3.10.0 <4.0.0` (was `>=3.0.0 <4.0.0`)
+  * Flutter: `>=3.38.0` (was `>=1.20.0`)
+* **Android**: Fixed Google Places SDK compatibility
+  * Downgraded Google Places SDK from 5.0.0 to 4.1.0 (fixes Kotlin compilation errors)
+  * Updated `flutter_google_places_sdk_android` SDK constraints to match main package
+* **iOS**: Updated `flutter_google_places_sdk_ios` SDK constraints to match main package
+* **Platform Interface**:
+  * Updated `flutter_google_places_sdk_platform_interface` SDK constraints
+  * Regenerated freezed code with updated SDK version
+* **HTTP Implementation**: Updated `flutter_google_places_sdk_http` SDK constraints
+* **Platform Support**:
+  * **BREAKING**: Removed web, Windows, Linux, and macOS platform support
+  * Now only supports Android and iOS (mobile-only)
+  * Removed dependencies for non-mobile platforms
+
+## 0.5.0
+
+* **iOS**: Upgrading `flutter_google_places_sdk_ios` to `0.3.0`
+  * **BREAKING**: Minimum iOS version is now 16.0 (was 14.0)
+  * Upgrade GooglePlaces SDK from 8.5.0 to 10.6.0
+* **Android**: Upgrading `flutter_google_places_sdk_android` to `0.3.0`
+  * **BREAKING**: Minimum Android API level is now 24 (Android 7.0, was API 21/Android 5.0)
+  * Upgrade Google Places SDK from 3.5.0 to 5.0.0
+
+## 0.4.3
+
+* Skipped version (used during development)
+
 ## 0.4.2+1
 
 * Upgrading `flutter_google_places_sdk_platform_interface` to `0.3.2+1` (new field types)

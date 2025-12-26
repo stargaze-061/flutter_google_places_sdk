@@ -1,22 +1,21 @@
 name: flutter_google_places_sdk
 description: A Flutter plugin for google places sdk that uses the native libraries on each platform
-version: 0.4.2+1
+version: 0.5.1
 homepage: https://github.com/matanshukry/flutter_google_places_sdk/tree/master/flutter_google_places_sdk
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
-  flutter: ">=1.20.0"
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  flutter_google_places_sdk_platform_interface: ^0.3.2+1
-  flutter_google_places_sdk_ios: ^0.2.0
-  flutter_google_places_sdk_web: ^0.2.0
-  flutter_google_places_sdk_android: ^0.2.0
-  flutter_google_places_sdk_windows: ^0.2.1
-  flutter_google_places_sdk_linux: ^0.2.1
-  flutter_google_places_sdk_macos: ^0.2.1
+  flutter_google_places_sdk_platform_interface:
+    path: ../flutter_google_places_sdk_platform_interface
+  flutter_google_places_sdk_ios:
+    path: ../flutter_google_places_sdk_ios
+  flutter_google_places_sdk_android:
+    path: ../flutter_google_places_sdk_android
 
 dev_dependencies:
   flutter_test:
@@ -30,11 +29,3 @@ flutter:
         default_package: flutter_google_places_sdk_android
       ios:
         default_package: flutter_google_places_sdk_ios
-      web:
-        default_package: flutter_google_places_sdk_web
-      windows:
-        default_package: flutter_google_places_sdk_windows
-      linux:
-        default_package: flutter_google_places_sdk_linux
-      macos:
-        default_package: flutter_google_places_sdk_macos

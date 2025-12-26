@@ -1,3 +1,10 @@
+## 0.2.2
+
+* **BREAKING**: Updated minimum SDK constraints
+  * Dart SDK: `>=3.10.0 <4.0.0` (was `>=3.0.0 <4.0.0`)
+  * Flutter: `>=3.38.0` (was `>=1.20.0`)
+* Regenerated freezed code with updated SDK version
+
 ## 0.2.1
 
 * Upgrading `freezed_annotation` to `^3.0.0`

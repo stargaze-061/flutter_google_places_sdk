@@ -1,3 +1,10 @@
+## 0.3.3
+
+* **BREAKING**: Updated minimum SDK constraints
+  * Dart SDK: `>=3.10.0 <4.0.0` (was `>=3.0.0 <4.0.0`)
+  * Flutter: `>=3.38.0` (was not specified)
+* Regenerated freezed code with updated SDK version
+
 ## 0.3.2+1
 
 * Adding missing field types

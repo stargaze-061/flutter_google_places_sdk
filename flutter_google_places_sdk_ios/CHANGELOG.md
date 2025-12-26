@@ -1,3 +1,14 @@
+## 0.3.1
+
+* **BREAKING**: Updated minimum SDK constraints
+  * Dart SDK: `>=3.10.0 <4.0.0` (was `>=3.0.0 <4.0.0`)
+  * Flutter: `>=3.38.0` (was `>=1.12.0`)
+
+## 0.3.0
+
+* **BREAKING**: Upgrade minimum iOS version from 14.0 to 16.0
+* Upgrade GooglePlaces SDK from 8.5.0 to 10.6.0
+
 ## 0.2.0
 
 * Upgrading `flutter_google_places_sdk_platform_interface` to `0.3.1+1`

@@ -1,3 +1,17 @@
+## 0.3.1
+
+* **BREAKING**: Updated minimum SDK constraints
+  * Dart SDK: `>=3.10.0 <4.0.0` (was `>=3.0.0 <4.0.0`)
+  * Flutter: `>=3.38.0` (was `>=1.20.0`)
+* **FIX**: Downgraded Google Places SDK from 5.0.0 to 4.1.0
+  * Fixes Kotlin compilation errors with unresolved references
+  * Version 4.1.0 is compatible with the current implementation
+
+## 0.3.0
+
+* **BREAKING**: Upgrade minimum Android SDK from API 21 (Android 5.0) to API 24 (Android 7.0)
+* Upgrade Google Places SDK from 3.5.0 to 5.0.0
+
 ## 0.2.0
 
 * No changes, released to a non-dev version
